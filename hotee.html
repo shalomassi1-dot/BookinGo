@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>devenir hote </title>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="indexHOTE.css">
+</head>
+<link rel="stylesheet" href="index.css">
+<body>
+ <form class="formulaire">
+  <h1>Devenir hote</h1>
+  <br>
+  <br>
+  <label for="name"></label>
+  <br>
+  <input type="text" id="name" name="name" placeholder="nom" required>
+  <br>
+  <br>
+  <label for="email"></label>
+  <br>
+  <input type="email" id="email" name="email" placeholder="email" required>
+  <br>
+  <br>
+  <label for="number"></label>
+  <br>
+  <input type="tel" id="number" name="number" placeholder="numero(s)" required>
+  <br>
+  <br>
+  <label for="address"></label>
+  <br>
+  <input type="text" id="address" name="address" placeholder="addresse(s)" required>
+  <br>
+  <br>
+  <label for="property-type" placeholder="type de propriété"> Type de propriété:</label>
+  <div class="select-container">
+  <select id="property-type" name="property-type" required>
+    <option value="apartment">Appartement</option>
+    <option value="house">Maison</option>
+    <option value="bed-breakfast">Chambre d'hôte</option>
+    <option value="other">Autre</option>
+  </select>
+  <i class="fas fa-chevron-down"></i>
+  </div>
+  <label for="description"></label>
+  <br>
+  <textarea id="description" name="description" rows="4" style="color: white;" placeholder="Description" required></textarea>
+  <br>
+  <br>
+  <button type="submit">Soumettre</button>
+ </form>
+</body>   
+</html>
+<script></script>

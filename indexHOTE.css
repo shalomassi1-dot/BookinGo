@@ -1,0 +1,184 @@
+body{
+    margin: 0;
+height: 100%;
+font-family: Arial, Helvetica, sans-serif;
+margin: 20px;
+background-image: url("WhatsApp Image 2025-11-03 à 19.47.08_1eb9cd3b.jpg");
+
+background-size: cover;
+}
+
+h1{
+    text-align: center;
+    color: blanchedalmond;
+    margin: 0%;
+}
+
+form{
+    width: 100%;
+    height: 115vh;
+    margin-right: 200px;
+    padding-right: 20px;
+max-width: 300px;
+margin: auto;
+padding: 20px;
+backdrop-filter: blur(20px);
+border: 4px solid #ccc;
+border-radius: 50px;
+background-color: transparent 5%;
+transition: 0.6s;
+}
+
+label{
+    display:block
+    margin-bottom 8px
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="address"],
+input[type="passaword"]
+select {
+  width: 20vw;
+  height: 8vh;
+  padding: 12px;
+  border: 1px solid black;
+background-color: transparent;
+color: #fff;
+font-size: 16px;
+outline: none;
+box-sizing: border-box;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+textarea{
+    background-color: transparent;
+}
+
+input[type="submit"] {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+input[type="submit"]:hover{
+    background-color: #bb82187a;
+}
+
+input[type="property-type"]
+input[type="description"]{
+    width: 100px;
+    padding: 8px;
+    margin: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+
+button{
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    font-size: 18px;
+    padding: 12px 24px;
+    border-radius: 10px;
+    width: 200px;
+    height: 50px;
+    cursor: pointer;
+    color: #f9f9f9;
+    background-color: #bb821896;  
+    margin-left: 150px;
+}
+
+button:hover{
+    background-color: #bb8218;
+}
+
+button::after{
+    background-color: #bb8218;
+}
+
+.select-container {
+    position:relative;
+    width: 250px;
+}
+
+select {
+width: 100%;
+padding: 10px;
+border-radius: 8px;
+border: 1px solid #ccc;
+appearance: none;
+background-color: #fff;
+}
+
+.select-container i {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #555;
+    pointer-events: none;
+}
+
+.placeholder{
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.p-1{
+    background-color: white;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.container{
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #bb8218;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    color: white;
+    text-align: center;
+
+
+}
+.container-1{
+    display: flex;
+    justify-content: space-between;
+    background-color: #bb8218;
+    padding: 20px;
+    color: white;
+}
+
+.bloc{
+    width: 30%;
+    text-align: justify;
+}
+
+.h3{
+    text-transform: uppercase;
+}
+
+.topbar{
+    display: flex;
+    flex-direction: column;
+    background-color:#bb8218 ;
+    color: white;
+    width: 100%;
+    text-align: center;
+    border-radius: 3px ;
+}

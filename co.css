@@ -1,0 +1,106 @@
+body{
+   margin: 0;
+   padding: 0;
+   background: url("WhatsApp Image 2025-11-03 à 19.47.08_1eb9cd3b.jpg");
+   background-size: cover;
+ 
+   
+}
+section{
+    border: 2px solid black;
+    border-radius: 30px;
+    align-items: center;
+    text-align: center;
+    width: 40%;
+    height: 60vh;
+    margin-left: 400px;
+    margin-top: 120px;
+    backdrop-filter: blur(3px);
+}
+section h1{
+   font-size: 50px;
+   align-items: center;
+   text-align: center;
+   margin-top: 30px;
+   margin-bottom: 30px;
+   font-style: oblique;
+}
+.name input{
+   width: 90%;
+   height: 5vh;
+   border-radius: 18px;
+   border: 2px solid black;
+   margin-bottom: 2px;
+   outline: none;
+   background-color: transparent;
+   padding-bottom: 5px;
+   padding-top: 5px;
+
+}
+.name input::placeholder{
+   opacity: 0.5;
+   color: grey;
+}
+.label input{
+   justify-content: space-between;
+   margin-bottom: 15px;
+   margin-top: 15px;
+   cursor: pointer;
+}
+.label a{
+   color: blue;
+   text-decoration: none;
+}
+.label a:hover{
+   text-decoration: underline;
+}
+.label label{
+   margin-right: 150px;
+   color: white;
+}
+.btn{
+   border-radius: 24px;
+   border: 0;
+   font-weight: bold;
+   width: 60%;
+   padding: 17px;
+   transition: 0.6s;
+   cursor: pointer;
+}
+.btn:hover{
+   background-color: transparent;
+   text-decoration: underline;
+   background-color: transparent;
+   border: 0;
+   width: 80%;
+   border: 2px solid black;
+}
+.btn a{
+   text-decoration: none;
+   color: black;
+
+}
+.enregistrement{
+   display: flex;
+   align-items: center;
+   text-align: center;
+}
+.inscrire{
+   
+   color: aqua;
+   font-size: 15px;
+   text-decoration: none;
+   display: flex;
+   padding-right: 25px;
+   
+}
+.inscrire:hover{
+   text-decoration: underline;
+}
+
+.pas-de-compte{
+   color: white;
+  margin-right: 300px;
+   display: flex;
+   padding-left: 15px;
+}
